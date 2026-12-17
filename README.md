@@ -2,7 +2,7 @@
 
 # Skynoxk
 
-I am just a Normal developer !!!
+I am just a vibe code developer !!!
 
 </div>
 
